@@ -14,6 +14,8 @@ only; no real funds are traded.
 
 ## Strategy
 
+Momentum ranking across seven coins, holding the top four.
+
 Waits for 12 bars of history, then every 12 hourly bars ranks FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH and WIF by volatility-adjusted trailing momentum (up to 36h), keeps the top 4 that also trade above their 24h EMA, and
 targets 24% in each. A basket-regime scale cuts exposure to 60% / 25% when the universe's 24h return is mildly / strongly negative, so a falling market mostly means holding cash. Rebalancing uses an 8%-of-equity band to limit fee churn.
 
