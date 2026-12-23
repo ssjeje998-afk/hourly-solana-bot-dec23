@@ -2,9 +2,9 @@
 
 A deterministic paper-trading bot for hourly Solana bars.
 
-![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/ssjeje998-afk/hourly-solana-bot-dec23/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/ssjeje998-afk/hourly-solana-bot-dec23/reward.svg)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/ssjeje998-afk/hourly-solana-bot-dec23/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/ssjeje998-afk/hourly-solana-bot-dec23/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04)
 
 Entry for the make.fun bounty [Hourly Solana Trading Bot Challenge (Dec 22)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04):
 a deterministic paper-trading bot on the `solana-bars-1h` template (hourly
