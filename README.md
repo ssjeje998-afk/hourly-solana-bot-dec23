@@ -1,6 +1,6 @@
 # Momentum Rotation Bot
 
-A deterministic paper-trading bot for hourly Solana bars.
+A deterministic paper-trading bot for hourly Solana bars, long-only and offline.
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04)
 [![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/ssjeje998-afk/hourly-solana-bot-dec23/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard)
